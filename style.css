@@ -1,0 +1,39 @@
+@media (min-width: 300px) {
+    *{background-color: #FFECC0;}
+    *{font-family: sans-serif;}
+    h2{font-weight: bolder;
+    font-style: normal;}
+    .verified{font-weight: normal;
+              color: red;}
+    .btn-info{font-weight: bolder;
+              border-radius: 40%;
+            border: solid blue;}
+    body{
+        width: 90%;
+        text-align: justify;
+    }
+}
+
+
+.section-5{
+    font-weight: bolder;
+}
+
+body{
+    font-size: 100%;
+    margin: 2%;
+    padding: 2%;
+   
+}
+
+.section-2{
+    font-style: oblique;
+}
+
+.section-3{
+    font-style: oblique;
+}
+
+
+
+
